@@ -1,0 +1,236 @@
+{
+  "3107360693": {
+    "initial_total_glory": 11605,
+    "initial_weekly_glory": 6416,
+    "started_at": 1796102666.971545,
+    "history": [
+      {
+        "t": 1796102666,
+        "time": "11:24",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796102836,
+        "time": "11:27",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796102887,
+        "time": "11:28",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104419,
+        "time": "11:53",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104479,
+        "time": "11:54",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104537,
+        "time": "11:55",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104618,
+        "time": "11:57",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104665,
+        "time": "11:58",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796105017,
+        "time": "12:03",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796105070,
+        "time": "12:04",
+        "total_glory": 11605,
+        "weekly_glory": 6416,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796310378,
+        "time": "21:06",
+        "total_glory": 78289,
+        "weekly_glory": 73100,
+        "weekly_gained": 66684,
+        "total_gained": 66684
+      },
+      {
+        "t": 1796310431,
+        "time": "21:07",
+        "total_glory": 78289,
+        "weekly_glory": 73100,
+        "weekly_gained": 66684,
+        "total_gained": 66684
+      },
+      {
+        "t": 1796310479,
+        "time": "21:07",
+        "total_glory": 78289,
+        "weekly_glory": 73100,
+        "weekly_gained": 66684,
+        "total_gained": 66684
+      },
+      {
+        "t": 1796310525,
+        "time": "21:08",
+        "total_glory": 78289,
+        "weekly_glory": 73100,
+        "weekly_gained": 66684,
+        "total_gained": 66684
+      },
+      {
+        "t": 1796310603,
+        "time": "21:10",
+        "total_glory": 78289,
+        "weekly_glory": 73100,
+        "weekly_gained": 66684,
+        "total_gained": 66684
+      }
+    ],
+    "last_info": {
+      "clan_id": "3107360693",
+      "clan_name": "\u300eR\u00caX\u300f\u00cb\u015aP\u00d8RT\u0160",
+      "captain_uid": 2997188752,
+      "level": 2,
+      "capacity": 35,
+      "member_count": 31,
+      "slogan": "ONLY FOR ESPORTS PLAYER",
+      "region": "BD",
+      "honor_points": 202649,
+      "total_glory": 78289,
+      "weekly_glory": 73100,
+      "next_reward_at": 1796594400
+    }
+  },
+  "3088397621": {
+    "initial_total_glory": null,
+    "initial_weekly_glory": 0,
+    "started_at": 1796103766.1220324,
+    "history": [
+      {
+        "t": 1796103766,
+        "time": "11:43",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796103848,
+        "time": "11:44",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104644,
+        "time": "11:57",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104696,
+        "time": "11:58",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104750,
+        "time": "11:59",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104925,
+        "time": "12:02",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796104974,
+        "time": "12:03",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796105047,
+        "time": "12:04",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796105107,
+        "time": "12:05",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      }
+    ],
+    "last_info": {
+      "clan_id": "3088397621",
+      "clan_name": "Guild 3088397621",
+      "captain_uid": 0,
+      "level": 1,
+      "capacity": 55,
+      "member_count": 0,
+      "slogan": "",
+      "region": "BD",
+      "honor_points": 0,
+      "total_glory": 0,
+      "weekly_glory": 0,
+      "next_reward_at": 0
+    }
+  }
+}

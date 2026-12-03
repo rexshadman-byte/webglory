@@ -1,0 +1,45 @@
+{
+  "admin": {
+    "password": "469c5f337e900c4953039ade1f3f6552171a9bb4e611c4575c2c020a1865a31b",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796310201.401605
+  },
+  "shadman": {
+    "password": "2797ecf9dcffdd760a86e5c88d54d813116038034f70dd0d4a6b596d534ffe15",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3107360693",
+        "clan_id": "3107360693",
+        "count": 1,
+        "region": "BD",
+        "at": 1796310236.1719513
+      },
+      {
+        "guild_id": "3107360693",
+        "clan_id": "3107360693",
+        "count": 1,
+        "region": "BD",
+        "at": 1796310239.6898675
+      },
+      {
+        "guild_id": "3107360693",
+        "clan_id": "3107360693",
+        "count": 1,
+        "region": "BD",
+        "at": 1796310375.225474
+      },
+      {
+        "guild_id": "3107360693",
+        "clan_id": "3107360693",
+        "count": 1,
+        "region": "BD",
+        "at": 1796310454.0389862
+      }
+    ],
+    "created": 1796310201.42136
+  }
+}
